@@ -1,0 +1,11 @@
+# What the checks establish
+
+The proofs use the finite calculations in [lower.py](lower.py) for page 3–5 and [strips.py](strips.py) with [upper.py](upper.py) for pages 6–8. The inputs are [trial.json](trial.json) and [columns.json](columns.json). Run the commands in the [guide](README.md) with assertions enabled. Reported decimal margins are for orientation; all acceptance tests use rationals or ball inequalities.
+
+## Independent calculations and negative controls
+
+* [second.py](second.py) builds the 36 matrices again, using **all points of each squared norm** and a sum of trigonometric factors instead of integer orbit representatives. It uses $D_{j+d,j}=e^{-x/2}x^{d/2}\sqrt{j!/(j+d)!}L_j^{(d)}(x)$ with the three-term Laguerre recurrence and 960-bit balls instead of successive displacement columns. A low-to-high Cholesky factorization proves positivity with the same margins. Increasing $T$ by .002 fails the primary test on the vacuum block in each row; replacing the .0003 comparison pad by .02 fails the arithmetic comparison. These controls do not bound the true optimum.
+* [contrast.py](contrast.py) independently recomputes four overlaps in each of eight strip centers at 1280 bits. In the Bargmann picture translate each polynomial by $\pm\bar z$, take the coefficient inner product with weights $j!$ and multiply by $e^{-|z|^2/2}$. All 32 complex results differ from the offset formulas by less than $10^{-90}$. Changing level six of column zero by .003 violates the nearest-overlap test in every strip. The same script checks the scalar correction bound. These independent calculations all use python-flint, so they are not independent of the interval library.
+* Running [upper.py](upper.py) by itself checks separate trial vectors at the six left endpoints, **not** the continuum argument. Split the vector field in [trial.json](trial.json) into two columns of 42 coefficients as on page 7, but divide by $10^{14}$. Use $P=247$ and start the infinite tail at shell 25. Each corrected cost is below the tabulated $U$.
+
+The structural argument on pages 9–11 does not need numerical photon brackets. Page 12 also uses the two cited earlier support results. None of the tests certifies that the unrestricted minimizer always has rank at most two.

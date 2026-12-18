@@ -1,5 +1,7 @@
 # One reference qubit for a triangular displacement alphabet?
 
+**[Follow-up: a strict advantage from one qubit](gap/README.md).** For all real areas from π through 1.2π, one qubit saves more than 1/6000 mean signal photons compared with any unassisted probe. The [12-page proof](gap/proof.pdf) also gives two strict scaling inequalities for the cost with an unrestricted reference. The all-area comparison between a qubit and an unrestricted reference remains open here. The original proposal uses [this earlier version](https://github.com/DelicateNorman/triangular-reference-qubit/tree/7a67488c547d3aec354c8eab9fac8effa4eb0336).
+
 [Question](question.md) · [Thirteen-page proof](proof.pdf) · [Check output](check_output.txt) · [Work log](log.md) · [Timed excerpts](trace.jsonl)
 
 Fix the triangular lattice with cell area $\pi\delta$ in the complex displacement plane, $\delta\ge1$. Does a qubit always suffice to minimize probe photons for perfect discrimination, even compared with an arbitrary retained reference?

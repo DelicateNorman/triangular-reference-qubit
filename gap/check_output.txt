@@ -1,0 +1,36 @@
+lower.py
+weighted low-column tail bound [1.161668e-18 +/- 3.06e-25]
+B 11000 min pivot [0.00045714807 +/- 3.12e-12] slack 0.018302946596327665
+B 11500 min pivot [0.00045958020 +/- 1.18e-12] slack 0.0019952091568526268
+B 11750 min pivot [0.00045977703 +/- 6e-16] slack 0.0012493719997658636
+B 11900 min pivot [0.00045962323 +/- 4.33e-12] slack 0.00027164867629432614
+B 11975 min pivot [0.00045952301 +/- 2.03e-12] slack 0.002662597230371384
+B 12000 min pivot [0.00045980439 +/- 1.61e-12] slack 0.005635817715677835
+second.py
+11000 six Cholesky factors verified
+11500 six Cholesky factors verified
+11750 six Cholesky factors verified
+11900 six Cholesky factors verified
+11975 six Cholesky factors verified
+12000 six Cholesky factors verified
+strips.py
+tail [9.7973e-39 +/- 1.12e-44] Lebesgue [3.5054999 +/- 2.70e-8]
+0 interpolation [1.380e-15 +/- 2.72e-19] e [1.0501e-6 +/- 4.51e-11] w [1.2720e-5 +/- 4.68e-10]
+1 interpolation [1.395e-15 +/- 1.71e-19] e [1.8881e-6 +/- 3.52e-11] w [2.3100e-5 +/- 1.68e-10]
+2 interpolation [1.412e-15 +/- 3.21e-20] e [2.1401e-6 +/- 8.75e-12] w [2.6322e-5 +/- 3.73e-10]
+3 interpolation [1.431e-15 +/- 6.68e-20] e [2.1174e-6 +/- 2.60e-11] w [2.6078e-5 +/- 3.42e-10]
+4 interpolation [1.458e-15 +/- 2.61e-19] e [1.6205e-6 +/- 2.16e-11] w [2.0077e-5 +/- 4.83e-11]
+5 interpolation [1.494e-15 +/- 3.82e-19] e [9.1671e-7 +/- 2.65e-12] w [1.1440e-5 +/- 3.09e-10]
+6 interpolation [1.558e-15 +/- 4.24e-19] e [4.0999e-7 +/- 2.51e-12] w [5.1945e-6 +/- 3.79e-11]
+7 interpolation [1.754e-15 +/- 3.80e-19] e [1.9122e-7 +/- 4.63e-12] w [2.4794e-6 +/- 1.49e-11]
+contrast.py
+32 complex translation checks, eight damaged inputs rejected
+correction at most [0.000106973162595 +/- 4.38e-16] and scalar comparison passed
+upper.py
+upper weighted tail [1.08019e-34 +/- 4.39e-40]
+A 10000 error [3.138e-7 +/- 2.44e-11] moment [3.728e-6 +/- 6.27e-11] cost bound [0.22961057785 +/- 4.47e-12]
+A 11000 error [1.550e-6 +/- 3.53e-11] moment [1.916e-5 +/- 4.40e-9] cost bound [0.18732857729 +/- 3.01e-12]
+A 11500 error [3.830e-7 +/- 4.54e-11] moment [4.830e-6 +/- 2.66e-11] cost bound [0.16532229924 +/- 3.78e-14]
+A 11750 error [1.766e-7 +/- 1.20e-11] moment [2.268e-6 +/- 4.59e-10] cost bound [0.15382793644 +/- 1.30e-12]
+A 11900 error [1.620e-7 +/- 2.38e-11] moment [2.088e-6 +/- 3.01e-10] cost bound [0.14672484353 +/- 4.23e-12]
+A 11975 error [1.575e-7 +/- 3.31e-11] moment [2.033e-6 +/- 5.88e-12] cost bound [0.14310766965 +/- 1.67e-12]
