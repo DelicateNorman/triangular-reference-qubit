@@ -1,12 +1,16 @@
 # One reference qubit for a triangular displacement alphabet?
 
-**[Follow-up: a strict advantage from one qubit](gap/README.md).** For all real areas from π through 1.2π, one qubit saves more than 1/6000 mean signal photons compared with any unassisted probe. The [12-page proof](gap/proof.pdf) also gives two strict scaling inequalities for the cost with an unrestricted reference. The all-area comparison between a qubit and an unrestricted reference remains open here. The original proposal uses [this earlier version](https://github.com/DelicateNorman/triangular-reference-qubit/tree/7a67488c547d3aec354c8eab9fac8effa4eb0336).
+**[Proposed full answer for independent review](support/README.md).** Our [15-page proof](support/proof.pdf) gives $m_2=m_\infty$ and a unique optimal signal density operator for every real $\delta\ge1$. The optimal rank is two through $\delta=1.2535$ and one from $\delta=1.27$ on. We do not locate the exact transition. See the [finite checks](support/checks.md), [outputs](support/scan_output.txt) and [proof log](support/log.md).
+
+**[Earlier comparison: a strict advantage from one qubit](gap/README.md).** For all real areas from π through 1.2π, one qubit saves more than 1/6000 mean signal photons compared with any unassisted probe. The [12-page proof](gap/proof.pdf) also gives two strict scaling inequalities for the cost with an unrestricted reference. The original proposal uses [this earlier version](https://github.com/DelicateNorman/triangular-reference-qubit/tree/7a67488c547d3aec354c8eab9fac8effa4eb0336).
+
+## Original proposal and local results
 
 [Question](question.md) · [Thirteen-page proof](proof.pdf) · [Check output](check_output.txt) · [Work log](log.md) · [Timed excerpts](trace.jsonl)
 
 Fix the triangular lattice with cell area $\pi\delta$ in the complex displacement plane, $\delta\ge1$. Does a qubit always suffice to minimize probe photons for perfect discrimination, even compared with an arbitrary retained reference?
 
-A qubit always suffices for **feasibility**. Our proposed local result for **optimality** is that for $1\le\delta\le1.000000001$ the unique optimal reduced state has rank exactly two, with photon cost at $\delta=1$ strictly between .22960871938 and .22960871940. Near $\delta=2$ our earlier supporting operator gives rank one. These results leave the question over all real areas open.
+A qubit always suffices for **feasibility**. Our proposed local result for **optimality** is that for $1\le\delta\le1.000000001$ the unique optimal reduced state has rank exactly two, with photon cost at $\delta=1$ strictly between .22960871938 and .22960871940. Near $\delta=2$ our earlier supporting operator gives rank one. The global result above was obtained after these local results.
 
 1. [Task](question.md), [construction and compactness](feasible.md), [variables](spaces.md), [uniform estimates](estimates.md).
 2. [Trial](inputs.md), [residual](residual.md), [tails and projections](projections.md), [variation in area](motion.md).
