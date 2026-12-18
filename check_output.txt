@@ -1,0 +1,32 @@
+Author checks only. Python 3.12.3 and python-flint 0.9.0, assertions on.
+In order: ball.py, projections.py and budgets.py
+ball.py
+1 0 derivative [-0.505016909448 +/- 4.84e-13]
+1 1 derivative [-0.115583433798 +/- 7.15e-14]
+2 1 derivative [-0.0180511985986 +/- 1.99e-14]
+norm errors [7.1039773725979e-12 +/- 5.31e-27] [7.6966509331475e-10 +/- 2.13e-24] [7.9334235404092e-12 +/- 2.26e-26]
+slopes [1.2910137114074 +/- 4.68e-14] [14.382136217101 +/- 2.94e-13]
+Bessel bounds [5.6181573241820 +/- 2.81e-14] [2.3702652440197 +/- 4.65e-14]
+potential [4.1589398854627 +/- 7.29e-15]
+trial moments, slopes and coefficient first moment OK
+tail, residual and Bessel budgets OK; untwisted product fails [-1.05604332e-14 +/- 2.55e-23]
+both shifted energies rejected
+projections.py
+weights [0.81263044811749 +/- 2.05e-15] [0.18736955188251 +/- 1.49e-15]
+diagonal shifts [0.11794839483 +/- 2.19e-12] [-0.51154766601 +/- 2.01e-12]
+cross [-0.31153989283062 +/- 4.55e-15] lower singular bound [0.5155530678 +/- 4.66e-11]
+1 0 joint overlap [-6.4655e-16 +/- 9.80e-23]
+0 1 joint overlap [-6.4655e-16 +/- 9.80e-23] + [+/- 1.49e-452]j
+1 1 joint overlap [-7.2905e-16 +/- 1.66e-22] + [+/- 1.23e-428]j
+2 1 joint overlap [1.6745e-16 +/- 4.24e-21] + [+/- 1.75e-400]j
+3 2 joint overlap [-7.2029e-17 +/- 1.05e-22] + [+/- 1.80e-354]j
+7 3 joint overlap [-1.7176e-17 +/- 5.65e-23] + [+/- 9.77e-272]j
+1 0 generator [-0.505016909448 +/- 4.84e-13]
+1 1 generator [-0.115583433798 +/- 7.15e-14] + [+/- 5.24e-427]j
+2 1 generator [-0.0180511985986 +/- 1.99e-14] + [+/- 1.60e-398]j
+second level [3.7676564237043 +/- 2.97e-15]
+budgets.py
+uniform inverse bound 80
+interval residual 4.81564e-08 plus at most 1e-85
+full gap and photon bracket OK
+two unsupported tolerances rejected
