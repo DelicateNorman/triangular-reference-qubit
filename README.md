@@ -1,6 +1,8 @@
 # One reference qubit for a triangular displacement alphabet?
 
-**[Proposed full answer for independent review](support/README.md).** Our [15-page proof](support/proof.pdf) gives $m_2=m_\infty$ and a unique optimal signal density operator for every real $\delta\ge1$. The optimal rank is two through $\delta=1.2535$ and one from $\delta=1.27$ on. We do not locate the exact transition. See the [finite checks](support/checks.md), [outputs](support/scan_output.txt) and [proof log](support/log.md).
+**[PC-90286: one rank transition](transition/README.md).** A [second 15-page proof](transition/proof.pdf) sharpens the rank statement. For a unique $\delta_c$ strictly between 1.25370029445 and 1.25370029465, the rank is two below $\delta_c$ and one at and above it. Approaching from below, the smaller eigenvalue vanishes linearly and the photon saving quadratically. This supplement uses the all-area proof below; the all-area proof is independent of the supplement. Both are for mathematical review.
+
+**[Proposed full answer for independent review](support/README.md).** Our [first 15-page proof](support/proof.pdf) gives $m_2=m_\infty$ and a unique optimal signal density operator for every real $\delta\ge1$. It already proves rank two through $\delta=1.2535$ and rank one from $\delta=1.27$ on. See the [finite checks](support/checks.md), [outputs](support/scan_output.txt) and [proof log](support/log.md).
 
 **[Earlier comparison: a strict advantage from one qubit](gap/README.md).** For all real areas from π through 1.2π, one qubit saves more than 1/6000 mean signal photons compared with any unassisted probe. The [12-page proof](gap/proof.pdf) also gives two strict scaling inequalities for the cost with an unrestricted reference. The original proposal uses [this earlier version](https://github.com/DelicateNorman/triangular-reference-qubit/tree/7a67488c547d3aec354c8eab9fac8effa4eb0336).
 

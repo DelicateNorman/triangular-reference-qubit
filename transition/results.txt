@@ -1,0 +1,20 @@
+uniform.py
+Lebesgue 40 [3.388429 +/- 4.34e-7]
+slope bounds [8.9595995 +/- 1.94e-8] [9.9109341 +/- 1.35e-8]
+geometry verified
+eig [2.768888e-43 +/- 1.99e-50] [6.284392e-38 +/- 7.29e-47]
+moment [1.076769e-20 +/- 3.00e-27] [2.444030e-15 +/- 3.76e-22]
+eig [2.445338e-43 +/- 3.17e-50] [5.550036e-38 +/- 9.76e-46]
+moment [1.103806e-20 +/- 3.35e-28] [2.505399e-15 +/- 2.05e-22]
+tail [2.1428005e-42 +/- 1.50e-50]
+arithmetic.py
+inverse 71.4393773848145 response 2.045994432 replacement 0.01423267284
+slope floor 5.93877289516
+locate.py
+central point [1.4207519e-16 +/- 1.25e-24] [5.6230698e-16 +/- 1.61e-24] [9.2584397e-14 +/- 1.17e-22] [1.7756604e-13 +/- 1.90e-21] [1.0863205e-14 +/- 1.83e-22] [6.8720263e-13 +/- 5.58e-22] [6.1141371 +/- 1.37e-8] [1.0000000 +/- 2e-12] [4.5643327 +/- 1.94e-8] [1.1112322 +/- 1.08e-8]
+t distances [8.698070696e-11 +/- 3.04e-21] [8.312259991e-11 +/- 2.07e-21]
+columns.py
+tail squared [3.769999e-95 +/- 2.52e-102]
+0 direct compressed residual [2.002538e-13 +/- 3.98e-20]
+cross.py
+four inputs, 16 moment checks, four radial identities and eight rejected alterations
